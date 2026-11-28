@@ -269,7 +269,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>DustinWehr/minimal-bitwarden-dedup</span>
-                                        <span>starred 12 hours ago</span>
+                                        <span>starred 20 hours ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Easy-to-review script to remove exact duplicates from a BitWarden vault</div>
@@ -496,7 +496,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 29 Nov 2026, 00:58:40 (timezone Australia/Brisbane) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 29 Nov 2026, 09:18:10 (timezone Australia/Brisbane) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
