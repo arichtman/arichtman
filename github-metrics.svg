@@ -428,7 +428,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>topolvm/pvc-autoresizer</span>
-                                        <span>starred 24 days ago</span>
+                                        <span>starred 25 days ago</span>
                                     </div>
                                 </div>
                                 <div class="field description">Auto-resize PersistentVolumeClaim objects based on Prometheus metrics</div>
@@ -496,7 +496,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 30 Nov 2026, 00:58:55 (timezone Australia/Brisbane) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 30 Nov 2026, 09:39:50 (timezone Australia/Brisbane) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
